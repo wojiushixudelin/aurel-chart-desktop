@@ -1,0 +1,16 @@
+AUREL Chart uses Qt for Python (PySide6 Essentials) 6.12.0 and Shiboken6.
+These libraries are dynamically linked and distributed under LGPLv3.
+Their license text is included under _internal/licenses.
+Library source and instructions: https://www.qt.io/qt-for-python
+Source release: https://download.qt.io/official_releases/QtForPython/
+You may replace the dynamically linked LGPL libraries with compatible modified
+versions and reverse engineer the application for debugging those modifications
+as permitted by the LGPL. No restriction in this application overrides those
+rights. Qt is a trademark of The Qt Company Ltd.
+
+Python: https://docs.python.org/3/license.html
+tzdata: https://github.com/python/tzdata (Apache-2.0)
+
+The chart is rendered natively with QPainter. No TradingView library or
+TradingView branding is included. Backtest trades are historical research
+records, not live executions and not a promise of future returns.
